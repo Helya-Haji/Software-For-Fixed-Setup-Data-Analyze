@@ -1,0 +1,16 @@
+import sys
+import pyqtgraph as pg
+from PyQt5.QtWidgets import QApplication
+from UI import MainWindow
+
+
+def main():
+    app = QApplication(sys.argv)
+    pg.setConfigOptions(imageAxisOrder="row-major")
+    window = MainWindow()
+    window.show()
+    sys.exit(app.exec_())
+
+
+if __name__ == "__main__":
+    main()
